@@ -10,7 +10,9 @@ Install from CRAN.
 
 ## Install catboost
 
-For Mac computers with Apple silicon:
+To install the R package catboost or build from source, follow its official [installation guide](https://catboost.ai/en/docs/concepts/r-installation).
+
+For example, to install the binary build for Mac computers with Apple silicon, use:
 
 ```r
 remotes::install_url(
@@ -19,4 +21,4 @@ remotes::install_url(
 )
 ```
 
-The URL can be retrieved from [catboost releases](https://github.com/catboost/catboost/releases).
+The package URL of the latest release can be retrieved from the [catboost releases page](https://github.com/catboost/catboost/releases).
