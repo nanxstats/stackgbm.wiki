@@ -1,4 +1,4 @@
-Some features in stackgbm rely on certain R packages which may require specific system configurations to install from source. To make the build process robust, these dependencies have been configured as runtime dependencies. Here are some instructions for installing such dependencies to enable the features in stackgbm.
+Some features in stackgbm rely on certain R packages which may require specific system configurations to install from source. To make the build process robust, these dependencies have been configured as soft dependencies or runtime dependencies. Here are some instructions for installing such dependencies to enable the features in stackgbm.
 
 ## Install xgboost
 
