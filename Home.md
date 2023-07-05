@@ -1,5 +1,5 @@
 Welcome to the stackgbm wiki!
 
-Contents
+## Contents
 
 - [Manage dependencies](Manage-dependencies)
