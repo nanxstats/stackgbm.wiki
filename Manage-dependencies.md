@@ -2,11 +2,19 @@ Some features in stackgbm rely on certain R packages which may require specific 
 
 ## Install xgboost
 
-Install from CRAN.
+Install from CRAN:
+
+```r
+install.packages("xgboost")
+```
 
 ## Install lightgbm
 
-Install from CRAN.
+Install from CRAN:
+
+```r
+install.packages("lightgbm")
+```
 
 ## Install catboost
 
