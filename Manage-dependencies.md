@@ -1,7 +1,5 @@
 Some features in stackgbm rely on certain R packages which may require specific system configurations to install from source. To make the build process robust, these dependencies have been configured as soft dependencies (`Suggests`) or runtime dependencies. Here are some instructions for installing such dependencies to enable the features in stackgbm.
 
-Besides installing the standard CPU versions described below, you can also install the GPU-enabled builds of these packages. Please check out the official installation guides for detailed instructions. Using GPUs for training might require light customization of the stackgbm code to specify the correct hardware type.
-
 ## Install xgboost
 
 Install from CRAN:
@@ -32,3 +30,7 @@ remotes::install_url(
 ```
 
 The package URL of the latest release can be retrieved from the [catboost releases page](https://github.com/catboost/catboost/releases).
+
+## GPU support
+
+Besides the standard CPU versions described above, you can also install and use the GPU-enabled builds of these packages. Please check out the official installation guides for detailed instructions. Using GPUs for training might require light customization of the stackgbm code to specify the correct hardware type.
