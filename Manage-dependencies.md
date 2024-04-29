@@ -31,6 +31,22 @@ remotes::install_url(
 
 The package URL of the latest release can be retrieved from the [catboost releases page](https://github.com/catboost/catboost/releases).
 
+## Install RhpcBLASctl
+
+lightgbm depends on an optional package RhpcBLASctl to detect the number of CPU cores.
+If it is not installed, you might see warning messages like this:
+
+```
+In .get_default_num_threads() :
+  Optional package 'RhpcBLASctl' not found. Detection of CPU cores might not be accurate.
+```
+
+Install it from CRAN:
+
+```r
+install.packages("RhpcBLASctl")
+```
+
 ## GPU support
 
 Besides the standard CPU versions described above, you can also install and use the GPU-enabled builds of these packages. Please check out the official installation guides for detailed instructions. Using GPUs for training might require light customization of the stackgbm code to specify the correct hardware type.
