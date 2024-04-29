@@ -24,7 +24,7 @@ For example, to install the binary build for Mac computers with Apple silicon, u
 
 ```r
 remotes::install_url(
-  "https://github.com/catboost/catboost/releases/download/v1.2/catboost-R-Darwin-1.2.tgz",
+  "https://github.com/catboost/catboost/releases/download/v1.2.5/catboost-R-darwin-universal2-1.2.5.tgz",
   INSTALL_opts = c("--no-multiarch", "--no-test-load", "--no-staged-install")
 )
 ```
